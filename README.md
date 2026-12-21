@@ -1,19 +1,22 @@
 # Adam Buzzard
 
-Operations leader turned software & AI systems builder based in Western New York (US Remote, EST).
+Operations leader turned AI marketing, e-commerce, and workflow systems builder based in Western New York (US Remote EST / Cuba, NY) · Portfolio: **[adambuzzard.com](https://adambuzzard.com)**.
 
-I spent nearly 20 years running real-world operations—managing a 10,000-SKU grocery produce department, building a regional wholesale produce business supplying ~24 restaurants/grocers and 17 school districts, and running a local honey business, apiary, blueberry farm, and NYS 20-C commercial kitchen. Now I build practical software, APIs, webhooks, and AI workflows on Linux that hold up under daily use.
+I spent 19 years running real-world operations—managing an 8-person, ~$17K–$22K/week (~$900K–$1M+ annualized run rate, <4% shrink) grocery produce department at Cuba Giant Food Mart, scaling regional B2B food wholesale to ~$140K peak annual product sales across 25–30 active accounts (incl. Ellicottville Country Store), serving as an **Executive Board Member of the Cuba, NY Chamber of Commerce (2012–2017)** & **Founder of the Dairy Week 3-on-3 Fundraiser (2010–2017)**, and operating a local honey brand and NYS Article 20-C commercial kitchen. Now I build practical websites, e-commerce pipelines, prospecting tools, and guardrailed AI workflows on Linux that hold up under daily use.
 
 ### What I Build
-- **[xlm.domains](https://xlm.domains)** — Live production platform and Model Context Protocol (MCP) server with BM25 documentation search, hard-coded credential-read blocks, spend and role limits, human approval checks, and automated pre-deploy/doc-parity verification.
-- **[Territory Commander](https://github.com/AdamBuzzard/territory-commander)** ([Live App](https://territory-commander-adam-buzzard.netlify.app)) — Self-serve B2B geospatial pipeline and territory mapping web app built with Leaflet and Python/Node.js geocoding to replace manual prospect spreadsheets.
-- **[stickybuzzard.com](https://stickybuzzard.com)** *(in active dev)* — End-to-end online order and physical fulfillment pipeline connecting TypeScript serverless functions, passkey admin login, Stripe webhooks, Shippo shipping labels, automated packing slips, and a zero-idle Linux print bridge for Brother and Rollo thermal printers.
+- **[stickybuzzard.com](https://stickybuzzard.com)** *(LIVE)* — End-to-end specialty honey storefront and physical fulfillment system running on a **`$0/mo` Cloudflare Workers + D1 backend** (zero monthly Shopify/SaaS fees), featuring **54 original apiary photos & brand assets**, custom/single-use promo codes, Stripe/Shippo integration, shopper-first live **`/llms.txt`** + 3-tool **`/mcp`** (optional `MCP` / `x402` agentic checkout layer beneath Stripe USD), a **219-check automated pre-publish QA script (`219/219 PASS`)**, an automated Brother laser (8.5×11" pack sheets) + Rollo thermal (4×6" labels) print bridge, a daily 9:00 AM prep briefing, and **5,500+ net wholesale honey units (2023–2026)** anchored by **1,800+ net units across 37 recurring reorders** (4 UPC-coded SKUs) at Giant Food Mart (Cuba, NY — Aisle 4 & Produce Dept.) · X: `@sticky_buzzard`
+- **[Territory Commander](https://github.com/AdamBuzzard/territory-commander)** ([Live App](https://territory-commander-adam-buzzard.netlify.app)) — Self-serve B2B geospatial territory mapping and route-planning web CRM built with Leaflet and Python/Node.js geocoding across **351 Western NY businesses** (incl. **29 in Ellicottville**, Olean 63, Wellsville 35, Salamanca 33, and Cuba 28) to replace manual prospect spreadsheets
+- **[xlm.domains](https://xlm.domains)** — Live production digital identity, automated checkout & web platform (verified `auth.` / `pay.` / `id.` rails) featuring a **72-tool Model Context Protocol (MCP) server**, BM25 documentation retrieval, automated 9-gate pre-publish QA across **130+ live public files**, scheduled daily/weekly briefings, release blogging (`6` posts), and active X/Discord community onboarding (`@xlmdomains`, `discord.gg/MWFB7QNeC`)
+- **[People AI Operations Workbench](https://people-ai-ops-adam-buzzard.netlify.app)** — Interactive reference prototype modeling webhook-verified onboarding automation, PII redaction, grounded documentation Q&A, and human-in-the-loop governance receipts (synthetic sample data)
 
-*(Most production repositories for `xlm.domains` and `stickybuzzard.com` are private; happy to walk through code, hooks, and live workflows on a call.)*
+*(Production repositories for `xlm.domains` and `stickybuzzard.com` are private; happy to walk through code, QA checks, and live workflows on a call.)*
 
 ### Day-to-Day Stack
-`TypeScript` · `Python` · `JavaScript / Node.js` · `REST APIs` · `Webhooks (Stripe / Shippo)` · `Model Context Protocol (MCP)` · `BM25 / RAG` · `Netlify Edge & Functions` · `WebAuthn / Passkeys` · `Linux` · `GitHub` · `Advanced Excel` · `Foundational SQL`
+`Google Antigravity IDE (VS Code-based)` · `Claude` & `Gemini` · `Git / GitHub` · `TypeScript` · `Python` · `JavaScript / Node.js` · `HTML / CSS` · `Cloudflare Workers & D1 (SQLite)` · `Netlify` · `REST APIs` · `Webhooks (Stripe / Shippo)` · `Model Context Protocol (MCP)` · `/llms.txt` · `Linux` · `Advanced Excel` · `QuickBooks` · `Google Business Profiles` · `Square POS`
 
 ### Connect
+- **Portfolio:** [adambuzzard.com](https://adambuzzard.com)
 - **LinkedIn:** [linkedin.com/in/adambuzzard](https://www.linkedin.com/in/adambuzzard/)
+- **Live Storefront:** [stickybuzzard.com](https://stickybuzzard.com)
 - **Email:** adamjbuzzard@gmail.com
